@@ -40,7 +40,7 @@ Plataforma web mobile-first para criar, publicar e interagir com histêÂ³ria
 ## Estrutura
 
 ```
-animabook/
+arckhe-animabook/
 ê¢âÅê¢ââ¬ê¢ââ¬ books/                         # Imagens PNG + story.md por livro
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ livro1/
 ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ Cena_01_...png
