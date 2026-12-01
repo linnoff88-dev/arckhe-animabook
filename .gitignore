@@ -37,7 +37,7 @@ yarn-error.log*
 .vercel
 
 # Imagens nos livros: rastreadas em public/books/ (não em books/)
-/books/**/*.png
+/books/**/# *.png
 /books/**/*.jpg
 /books/**/*.jpeg
 /books/**/*.webp
