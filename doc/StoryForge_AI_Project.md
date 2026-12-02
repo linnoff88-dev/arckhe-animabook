@@ -121,7 +121,7 @@ Para cada cena:
 
 ### ê°Å¸Å½Âµ MêÂºsica
 
--   Trilha cARCKHêtogrêÂ¡fica
+-   Trilha cARCKHÉtogrêÂ¡fica
 -   Loop base ou faixa completa
 
 Arquivos organizados:
@@ -143,7 +143,7 @@ SaêÂ­das: - MP4 horizontal - MP4 vertical - Trailer automêÂ¡tico
 
 ## ê°Å¸âÅ¸ Montagem Final
 
-Sistema: - Junta cenas - Equaliza êÂ¡udio - Aplica LUT cARCKHêtogrêÂ¡fico -
+Sistema: - Junta cenas - Equaliza êÂ¡udio - Aplica LUT cARCKHÉtogrêÂ¡fico -
 Adiciona crêÂ©ditos - Exporta versêÂ£o final
 
 Status final: - rendered - final
