@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-animabook — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-animabook/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-animabook</h1><p>[animabook.vercel.app](https://animabook.vercel.app)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-animabook/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-animabook/guia/">Guia</a></div>
+<div class="wrap">
+<p><a href="capa/capa.png">![arckhe-animabook — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-animabook/)</p>
+<h1>Animabook</h1>
+<p><a href="doc/preview.jpg">![Animabook — estante de livros</a>](https://animabook.vercel.app)</p>
+<p><strong><a href="https://animabook.vercel.app">animabook.vercel.app</a></strong></p>
+<p>Plataforma web mobile-first para criar, publicar e interagir com histórias em quadrinhos animadas. Qualquer pessoa lê os livros; usuários logados escrevem seu próprio rascunho e publicam versões autorais que outros podem curtir e comentar.</p>
+<p>---</p>
+<h2>Funcionalidades</h2>
+<ul>
+<li><strong>Reader animado</strong> — balões de fala com spring animation, narrador com efeito typewriter, transições entre cenas, swipe para navegar</li>
+<li><strong>Sidebar de publicações</strong> — painel lateral na página do livro lista todas as versões publicadas; ao selecionar, a história e o painel social carregam inline</li>
+<li><strong>Editor por usuário</strong> — cada usuário tem seu próprio rascunho por livro; salvo no Supabase com Ctrl+S</li>
+<li><strong>Balões arrastáveis</strong> — posicione cada balão livremente sobre a imagem</li>
+<li><strong>Publicações</strong> — botão "Publicar 🚀" cria versão pública; múltiplas publicações por livro, uma por autor</li>
+<li><strong>Likes e comentários</strong> — interações sociais nas publicações (requer login)</li>
+<li><strong>Auth completo</strong> — login/registro com email + senha via Supabase Auth</li>
+<li><strong>Contador de acessos</strong> — home exibe total de pageviews, visitantes logados e anônimos (via tabela <code>visits</code>)</li>
+<li><strong>Aspect ratio dinâmico</strong> — suporte a imagens landscape, portrait e square sem distorção</li>
+<li><strong>Mobile-first</strong> — layout responsivo, swipe para navegar entre cenas</li>
+</ul>
+<p>---</p>
+<h2>Stack</h2>
+<table>
+<tr><th>Tecnologia</th><th>Uso</th></tr>
+<tr><th>Next.js 16 (App Router)</th><th>Framework, SSR, API routes, Proxy (middleware)</th></tr>
+<tr><th>React 19 + TypeScript</th><th>UI</th></tr>
+<tr><th>Framer Motion 12</th><th>Animações, drag &amp; drop</th></tr>
+<tr><th>Tailwind CSS 4</th><th>Estilização (sem config file)</th></tr>
+<tr><th>Supabase</th><th>Auth, banco de dados (drafts, publications, likes, comments)</th></tr>
+<tr><th>`@supabase/ssr`</th><th>Sessão em cookies para SSR</th></tr>
+<tr><th>Google Fonts</th><th>Fredoka, Bangers, Nunito</th></tr>
+</table>
+<p>---</p>
+<h2>Estrutura</h2>
+<pre>
+animabook/
+├── books/                         # Imagens PNG + story.md por livro
+│   ├── livro1/
+│   │   ├── Cena_01_...png
+│   │   └── story.md
+│   └── livro2/...
+│
+├── scripts/
+│   └── copyBooks.mjs              # Copia books/ → public/books/ antes do build
+│
+└── src/
+    ├── proxy.ts                   # Protege /editor/* (redireciona para /login)
+    ├── app/
+    │   ├── page.tsx               # Home: estante de livros
+    │   ├── sobre/                 # Página &quot;Como funciona&quot;
+    │   ├── login/                 # Login / registro
+    │   ├── book/[bookId]/         # Reader + lista de publicações
+    │   ├── editor/[bookId]/       # Editor (requer login)
+    │   ├── publication/[id]/      # Visualiza publicação + likes + comentários
+    │   ├── api/story/[bookId]/
+    │   │   ├── route.ts           # GET/POST rascunho
+    │   │   └── publish/route.ts   # POST cria publicação
+    │   └── api/visit/
+    │       └── route.ts           # POST registra visita (session_id + user_id opcional)
+    ├── components/
+    │   ├── reader/                # BookReader, SceneView, SpeechBubble, NarratorBox
+    │   ├── editor/                # StoryEditor, SceneEditorPanel, EditorToolbar
+    │   ├── auth/                  # AuthForm
+    │   └── ui/                   # BookShelf, ProgressDots, LikeButton, CommentSection, PublicationList
+    ├── lib/
+    │   ├── types.ts               # Scene, StoryData, Publication, Comment, UserProfile
+    │   ├── parseStory.ts
+    │   ├── getBooks.ts
+    │   ├── supabase-browser.ts    # Cliente browser (anon key)
+    │   ├── supabase-server.ts     # Cliente server (cookies)
+    │   └── supabase.ts            # Cliente admin (service role — server only)
+    └── hooks/
+        ├── useTypewriter.ts
+        ├── useSwipe.ts
+        └── useSceneState.ts
+</pre>
+<p>---</p>
+<h2>Banco de dados (Supabase)</h2>
+<pre>
+profiles      -- id, username
+drafts        -- user_id, book_id, content   (unique user+book)
+publications  -- user_id, book_id, content, published_at
+likes         -- user_id, publication_id     (PK composta)
+comments      -- user_id, publication_id, text, created_at
+visits        -- session_id, user_id (nullable), created_at
+</pre>
+<p>Todas as tabelas têm RLS habilitada. Leitura de publicações/likes/comentários é pública; escrita requer autenticação. A tabela <code>visits</code> permite insert público (anon); leitura via service role apenas.</p>
+<pre>
+-- criar tabela visits
+create table visits (
+  id uuid default gen_random_uuid() primary key,
+  user_id uuid references auth.users,
+  session_id text not null,
+  created_at timestamptz default now()
+);
+alter table visits enable row level security;
+create policy &quot;visits insert public&quot; on visits for insert with check (true);
+</pre>
+<p>---</p>
+<h2>Variáveis de ambiente</h2>
+<pre>
+NEXT_PUBLIC_SUPABASE_URL=https://...supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ...          # chave pública (anon)
+SUPABASE_SERVICE_ROLE_KEY=eyJ...              # chave secreta (server only)
+</pre>
+<p>---</p>
+<h2>Formato do story.md</h2>
+<pre>
+# Título do Livro
+
+&lt;!-- scene: Cena_01_arquivo.png --&gt;
+
+&gt; Texto do narrador aparece acima da imagem com efeito typewriter.
+
+[Personagem@esq x=0.12 y=0.25]: Fala do personagem da esquerda.
+[Personagem@dir x=0.65 y=0.40]: Fala do personagem da direita.
+
+&lt;!-- scene: Cena_02_arquivo.png --&gt;
+
+&gt; Próxima cena...
+</pre>
+<p><strong>Regras:</strong></p>
+<ul>
+<li><code><!-- scene: arquivo.png --></code> → nova cena</li>
+<li><code>> texto</code> → narrador</li>
+<li><code>[Nome@esq]</code> ou <code>[Nome@dir]</code> → balão esquerdo ou direito</li>
+<li><code>x=0.5 y=0.3</code> → posição do balão (fração 0–1 do container); opcional</li>
+</ul>
+<p>---</p>
+<h2>Rodando localmente</h2>
+<pre>
+npm install
+npm run dev
+# abre em http://localhost:3000
+</pre>
+<table>
+<tr><th>URL</th><th>O que faz</th></tr>
+<tr><th>`/`</th><th>Estante de livros</th></tr>
+<tr><th>`/sobre`</th><th>Como funciona</th></tr>
+<tr><th>`/login`</th><th>Login / registro</th></tr>
+<tr><th>`/book/livro1`</th><th>Lê o livro 1</th></tr>
+<tr><th>`/editor/livro1`</th><th>Editor (requer login)</th></tr>
+<tr><th>`/publication/[id]`</th><th>Visualiza publicação com likes/comentários</th></tr>
+</table>
+<p>---</p>
+<h2>Fluxo de autoria</h2>
+<pre>
+1. npm run dev
+2. Acesse /login → crie sua conta
+3. Acesse /editor/livro1
+4. Escreva narrador e diálogos por cena
+5. Arraste os balões para a posição desejada
+6. Ctrl+S para salvar rascunho no Supabase
+7. Clique em &quot;🚀 Publicar&quot; → redirecionado para /publication/[id]
+8. Outros usuários podem curtir e comentar
+</pre>
+<p>---</p>
+<h2>Deploy</h2>
+<pre>
+# Inclua o livro inteiro; use -f porque imagens em books/ ficam ignoradas no git
+git add -f books/livro1/
+git commit -m &quot;conteúdo livro1&quot;
+git push   # Vercel faz build + deploy automaticamente (~90s)
+</pre>
+<p><strong>Vercel:</strong> configurar as três variáveis de ambiente em Settings → Environment Variables.</p>
+<p><strong>Importante:</strong> nunca commite <code>public/books/</code>; ele é gerado no build a partir de <code>books/</code>.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-animabook">arckhe-animabook</a></div>
+</body>
+</html>
