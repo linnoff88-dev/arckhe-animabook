@@ -21,4 +21,4 @@
 | Ticha | Lagartixa | |
 | Rosinha | Porquinha | |
 | Roc | Sapo | |
-| Ale | Pastor alemêo | |
+| Ale | Pastor alemão | |

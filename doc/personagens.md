@@ -1,4 +1,4 @@
-Aqui está a lista de todos os nomes criados na sessêo:
+Aqui está a lista de todos os nomes criados na sessão:
 
 **Personagens principais**
 
@@ -17,5 +17,5 @@ Aqui está a lista de todos os nomes criados na sessêo:
 * Ticha (lagartixa)
 * Rosinha (porquinha)
 * Roc (sapo)
-* Ale (pastor alemêo)
+* Ale (pastor alemão)
 
