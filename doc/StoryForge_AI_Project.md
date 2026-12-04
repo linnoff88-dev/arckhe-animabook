@@ -1,127 +1,127 @@
-# ê°Å¸Å½Â¬ StoryForge AI
+# 🎬 StoryForge AI
 
-Sistema de CriaêÂ§êÂ£o Automatizada de SêÂ©ries com IA
+Sistema de Criação Automatizada de Séries com IA
 
 ------------------------------------------------------------------------
 
-# ê°Å¸âÅ VisêÂ£o Geral
+# 📌 Visão Geral
 
-StoryForge AI êÂ© uma plataforma que permite:
+StoryForge AI é uma plataforma que permite:
 
-1.  Criar um projeto de sêÂ©rie
-2.  Gerar mundo, personagens e episêÂ³dios automaticamente
+1.  Criar um projeto de série
+2.  Gerar mundo, personagens e episódios automaticamente
 3.  Editar e aprovar cada etapa
 4.  Gerar roteiro
 5.  Gerar imagens
-6.  Gerar êÂ¡udio
-7.  Gerar mêÂºsica
-8.  Gerar vêÂ­deo
-9.  Fazer montagem final automêÂ¡tica
+6.  Gerar áudio
+7.  Gerar música
+8.  Gerar vídeo
+9.  Fazer montagem final automática
 
 Fluxo estruturado em 10 etapas.
 
 ------------------------------------------------------------------------
 
-# ê°Å¸Ââê¯Â¸Â Estrutura do Projeto
+# 🏗️ Estrutura do Projeto
 
-Cada projeto contêÂ©m:
+Cada projeto contém:
 
-Projeto_X/ ê¢âÅê¢ââ¬ê¢ââ¬ 1_Descricao_Geral ê¢âÅê¢ââ¬ê¢ââ¬ 2_Mundo ê¢âÅê¢ââ¬ê¢ââ¬ 3_Personagens ê¢âÅê¢ââ¬ê¢ââ¬
-4_Arco_Temporada ê¢âÅê¢ââ¬ê¢ââ¬ 5_Lista_Episodios ê¢âÅê¢ââ¬ê¢ââ¬ 6_Episodio_Selecionado ê¢âÅê¢ââ¬ê¢ââ¬
-7_Roteiro_Aprovado ê¢âÅê¢ââ¬ê¢ââ¬ 8_Audio_Imagens ê¢âÅê¢ââ¬ê¢ââ¬ 9_Video_Cenas ê¢ââê¢ââ¬ê¢ââ¬
+Projeto_X/ ├── 1_Descricao_Geral ├── 2_Mundo ├── 3_Personagens ├──
+4_Arco_Temporada ├── 5_Lista_Episodios ├── 6_Episodio_Selecionado ├──
+7_Roteiro_Aprovado ├── 8_Audio_Imagens ├── 9_Video_Cenas └──
 10_Montagem_Final
 
 ------------------------------------------------------------------------
 
-# ê°Å¸âÂ Fluxo de ExecuêÂ§êÂ£o (1 ê¢â â 10)
+# 🔁 Fluxo de Execução (1 → 10)
 
-## 1ê¯Â¸Âê¢ÆÂ£ DescriêÂ§êÂ£o Geral
+## 1️⃣ Descrição Geral
 
-UsuêÂ¡rio escreve ideia base.
+Usuário escreve ideia base.
 
-Sistema gera: - Tema - GêÂªnero - PêÂºblico-alvo - Tom narrativo -
-ReferêÂªncias
+Sistema gera: - Tema - Gênero - Público-alvo - Tom narrativo -
+Referências
 
-Status possêÂ­veis: - draft - generated - edited - approved
+Status possíveis: - draft - generated - edited - approved
 
 ------------------------------------------------------------------------
 
-## 2ê¯Â¸Âê¢ÆÂ£ Mundo
+## 2️⃣ Mundo
 
-Sistema gera: - Ano - AmbientaêÂ§êÂ£o - Tecnologia - Regras do universo -
+Sistema gera: - Ano - Ambientação - Tecnologia - Regras do universo -
 Conflitos globais
 
 ------------------------------------------------------------------------
 
-## 3ê¯Â¸Âê¢ÆÂ£ Personagens
+## 3️⃣ Personagens
 
-Sistema gera: - Protagonista - Antagonista - SecundêÂ¡rios - Conflitos
-internos - MotivaêÂ§êÂ£o
+Sistema gera: - Protagonista - Antagonista - Secundários - Conflitos
+internos - Motivação
 
-UsuêÂ¡rio pode editar e aprovar.
+Usuário pode editar e aprovar.
 
 ------------------------------------------------------------------------
 
-## 4ê¯Â¸Âê¢ÆÂ£ Arco da Temporada
+## 4️⃣ Arco da Temporada
 
-Sistema gera: - Conflito central - MistêÂ©rio principal - ClêÂ­max - Final
+Sistema gera: - Conflito central - Mistério principal - Clímax - Final
 da temporada
 
 ------------------------------------------------------------------------
 
-## 5ê¯Â¸Âê¢ÆÂ£ Lista de EpisêÂ³dios
+## 5️⃣ Lista de Episódios
 
-Sistema gera 5--10 episêÂ³dios:
+Sistema gera 5--10 episódios:
 
--   Ep 1 -- TêÂ­tulo
--   Ep 2 -- TêÂ­tulo
--   Ep 3 -- TêÂ­tulo
+-   Ep 1 -- Título
+-   Ep 2 -- Título
+-   Ep 3 -- Título
 -   ...
 
-UsuêÂ¡rio pode: - Criar novo - Reordenar - Apagar - Selecionar episêÂ³dio
+Usuário pode: - Criar novo - Reordenar - Apagar - Selecionar episódio
 
 ------------------------------------------------------------------------
 
-## 6ê¯Â¸Âê¢ÆÂ£ EpisêÂ³dio Selecionado
+## 6️⃣ Episódio Selecionado
 
 Sistema gera: - Sinopse detalhada - Estrutura em 3 atos - Cliffhanger
 
-ApêÂ³s aprovaêÂ§êÂ£o ê¢â â libera roteiro completo.
+Após aprovação → libera roteiro completo.
 
 ------------------------------------------------------------------------
 
-## 7ê¯Â¸Âê¢ÆÂ£ Roteiro Completo
+## 7️⃣ Roteiro Completo
 
 Formato profissional:
 
-INT. LABORATêâRIO -- NOITE
+INT. LABORATÓRIO -- NOITE
 
-CAEL: (voz baixa) --- Isso nêÂ£o êÂ© um eco.
+CAEL: (voz baixa) --- Isso não é um eco.
 
-Inclui: - DivisêÂ£o por cenas - DescriêÂ§êÂ£o visual - EmoêÂ§êÂ£o - Movimentos de
-cêÂ¢mera - DuraêÂ§êÂ£o estimada
+Inclui: - Divisão por cenas - Descrição visual - Emoção - Movimentos de
+câmera - Duração estimada
 
 ------------------------------------------------------------------------
 
-## 8ê¯Â¸Âê¢ÆÂ£ GeraêÂ§êÂ£o de MêÂ­dia
+## 8️⃣ Geração de Mídia
 
 Para cada cena:
 
-### ê°Å¸Å½Â¨ Imagem
+### 🎨 Imagem
 
 -   Prompt estruturado
 -   Estilo consistente
 -   Seed fixa para personagens
 
-### ê°Å¸Å½â¢ê¯Â¸Â êÂudio
+### 🎙️ Áudio
 
 -   Voz por personagem
--   EmoêÂ§êÂ£o ajustada
+-   Emoção ajustada
 -   Sons ambiente
 
-### ê°Å¸Å½Âµ MêÂºsica
+### 🎵 Música
 
--   Trilha cARCKHÉtogrêÂ¡fica
+-   Trilha cinematográfica
 -   Loop base ou faixa completa
 
 Arquivos organizados:
@@ -130,27 +130,27 @@ Arquivos organizados:
 
 ------------------------------------------------------------------------
 
-## 9ê¯Â¸Âê¢ÆÂ£ GeraêÂ§êÂ£o de VêÂ­deo
+## 9️⃣ Geração de Vídeo
 
-Processo: - Animar imagens - Sincronizar êÂ¡udio - Inserir mêÂºsica -
-Adicionar transiêÂ§êÂµes
+Processo: - Animar imagens - Sincronizar áudio - Inserir música -
+Adicionar transições
 
-Ferramentas possêÂ­veis: - FFmpeg - MoviePy - Runway API - Pika API
+Ferramentas possíveis: - FFmpeg - MoviePy - Runway API - Pika API
 
-SaêÂ­das: - MP4 horizontal - MP4 vertical - Trailer automêÂ¡tico
+Saídas: - MP4 horizontal - MP4 vertical - Trailer automático
 
 ------------------------------------------------------------------------
 
-## ê°Å¸âÅ¸ Montagem Final
+## 🔟 Montagem Final
 
-Sistema: - Junta cenas - Equaliza êÂ¡udio - Aplica LUT cARCKHÉtogrêÂ¡fico -
-Adiciona crêÂ©ditos - Exporta versêÂ£o final
+Sistema: - Junta cenas - Equaliza áudio - Aplica LUT cinematográfico -
+Adiciona créditos - Exporta versão final
 
 Status final: - rendered - final
 
 ------------------------------------------------------------------------
 
-# ê°Å¸Â§Â  Arquitetura TêÂ©cnica
+# 🧠 Arquitetura Técnica
 
 ## Backend
 
@@ -161,11 +161,11 @@ Status final: - rendered - final
 
 Inicial: - SQLite local
 
-ProduêÂ§êÂ£o: - Supabase (PostgreSQL)
+Produção: - Supabase (PostgreSQL)
 
 ------------------------------------------------------------------------
 
-# ê°Å¸ââê¯Â¸Â Estrutura de Banco (Supabase)
+# 🗄️ Estrutura de Banco (Supabase)
 
 ## Tabela: projects
 
@@ -211,7 +211,7 @@ ProduêÂ§êÂ£o: - Supabase (PostgreSQL)
 
 ------------------------------------------------------------------------
 
-# ê°Å¸Â¤â APIs Integradas
+# 🤖 APIs Integradas
 
 ## LLM (roteiro)
 
@@ -226,19 +226,19 @@ ProduêÂ§êÂ£o: - Supabase (PostgreSQL)
 -   Leonardo
 -   OpenAI Images
 
-## êÂudio
+## Áudio
 
 -   ElevenLabs
 -   OpenAI TTS
 -   PlayHT
 
-## MêÂºsica
+## Música
 
 -   Suno
 -   Udio
 -   Stable Audio
 
-## VêÂ­deo
+## Vídeo
 
 -   Runway
 -   Pika
@@ -246,7 +246,7 @@ ProduêÂ§êÂ£o: - Supabase (PostgreSQL)
 
 ------------------------------------------------------------------------
 
-# ê°Å¸ÅÂ Interface
+# 🌐 Interface
 
 ## Web (principal)
 
@@ -256,42 +256,42 @@ ProduêÂ§êÂ£o: - Supabase (PostgreSQL)
 
 Menu lateral:
 
-\[1\] DescriêÂ§êÂ£o \[2\] Mundo \[3\] Personagens \[4\] Arco \[5\] EpisêÂ³dios
-\[6\] EpisêÂ³dio Atual \[7\] Roteiro \[8\] MêÂ­dia \[9\] VêÂ­deo \[10\] Final
+\[1\] Descrição \[2\] Mundo \[3\] Personagens \[4\] Arco \[5\] Episódios
+\[6\] Episódio Atual \[7\] Roteiro \[8\] Mídia \[9\] Vídeo \[10\] Final
 
 ------------------------------------------------------------------------
 
-## Telegram (extensêÂ£o)
+## Telegram (extensão)
 
-Permite: - Criar projeto - Aprovar etapas - Gerar novo episêÂ³dio -
-Receber vêÂ­deo final
+Permite: - Criar projeto - Aprovar etapas - Gerar novo episódio -
+Receber vídeo final
 
 ------------------------------------------------------------------------
 
-# ê°Å¸ââ Sistema de Status
+# 🔄 Sistema de Status
 
 draft generated edited approved rendered final
 
-Cada etapa sêÂ³ desbloqueia a prêÂ³xima quando estiver `approved`.
+Cada etapa só desbloqueia a próxima quando estiver `approved`.
 
 ------------------------------------------------------------------------
 
-# ê°Å¸Å¡â¬ Roadmap de Desenvolvimento
+# 🚀 Roadmap de Desenvolvimento
 
 ## Fase 1
 
 -   Backend
 -   Banco
--   GeraêÂ§êÂ£o de roteiro
+-   Geração de roteiro
 
 ## Fase 2
 
 -   Imagem
--   êÂudio
+-   Áudio
 
 ## Fase 3
 
--   VêÂ­deo automêÂ¡tico
+-   Vídeo automático
 
 ## Fase 4
 
@@ -299,14 +299,14 @@ Cada etapa sêÂ³ desbloqueia a prêÂ³xima quando estiver `approved`.
 
 ------------------------------------------------------------------------
 
-# ê°Å¸Å½Â¯ Objetivo Final
+# 🎯 Objetivo Final
 
 Criar um:
 
-ê°Å¸Å½Â¬ EstêÂºdio Automatizado de SêÂ©ries com IA
+🎬 Estúdio Automatizado de Séries com IA
 
 Possibilidades: - SaaS - Ferramenta para criadores - Plataforma de anime
-IA - Gerador de novelas IA - Sistema de produêÂ§êÂ£o automatizada
+IA - Gerador de novelas IA - Sistema de produção automatizada
 
 ------------------------------------------------------------------------
 

@@ -1,22 +1,22 @@
-# Guia de GeraêÂ§êÂ£o de VêÂ­deo (SkyReels V3)
+# Guia de Geração de Vídeo (SkyReels V3)
 
-Este arquivo define as regras para geraêÂ§êÂ£o de vêÂ­deos via SkyReels V3.
+Este arquivo define as regras para geração de vídeos via SkyReels V3.
 O campo `prompt` de cada cena usa estas diretrizes.
 
-## Tasks disponêÂ­veis
-- **reference_to_video**: gera vêÂ­deo a partir de 1ê¢â¬â4 imagens de referêÂªncia + prompt
-- **single_shot_extension**: estende vêÂ­deo existente (5ê¢â¬â30s)
-- **shot_switching_extension**: estende com transiêÂ§êÂ£o cinemêÂ¡tica (mêÂ¡x. 5s)
-- **talking_avatar**: avatar falante (retrato + êÂ¡udio, atêÂ© 200s)
+## Tasks disponíveis
+- **reference_to_video**: gera vídeo a partir de 1–4 imagens de referência + prompt
+- **single_shot_extension**: estende vídeo existente (5–30s)
+- **shot_switching_extension**: estende com transição cinemática (máx. 5s)
+- **talking_avatar**: avatar falante (retrato + áudio, até 200s)
 
-## Regras do prompt de vêÂ­deo
-- Escreva em INGLêÅ S
-- Inclua: composiêÂ§êÂ£o, iluminaêÂ§êÂ£o, movimento de cêÂ¢mera, emoêÂ§êÂ£o, aêÂ§êÂ£o dos personagens
-- Seja especêÂ­fico sobre direêÂ§êÂµes (up/down/left/right) ê¢â¬â o vêÂ­deo seguirêÂ¡ exatamente
-- ê¢Å¡Â  COERêÅ NCIA: o prompt de vêÂ­deo DEVE descrever a mesma aêÂ§êÂ£o/direêÂ§êÂ£o que o audio_text
+## Regras do prompt de vídeo
+- Escreva em INGLÊS
+- Inclua: composição, iluminação, movimento de câmera, emoção, ação dos personagens
+- Seja específico sobre direções (up/down/left/right) — o vídeo seguirá exatamente
+- ⚠ COERÊNCIA: o prompt de vídeo DEVE descrever a mesma ação/direção que o audio_text
 
-## ReferêÂªncias visuais (ref_imgs)
-- MêÂXIMO 4 imagens por cena
+## Referências visuais (ref_imgs)
+- MÁXIMO 4 imagens por cena
 - Use SEMPRE a imagem do ambiente + imagem do personagem que aparece
 - NUNCA duas imagens do mesmo personagem (duplica o personagem na cena)
 
