@@ -383,7 +383,7 @@ export function BookShelf({ books, videos, isLoggedIn, username, visitStats }: B
             Canais:
           </span>
           {[
-            { href: 'https://www.youtube.com/@inemagamer', label: '@inemagamer' },
+            { href: 'https://www.youtube.com/@arckhegamer', label: '@arckhegamer' },
             { href: 'https://www.youtube.com/@inematdsx', label: '@linnoff88-devx' },
           ].map(ch => (
             <motion.a
