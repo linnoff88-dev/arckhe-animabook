@@ -1,4 +1,4 @@
-[![arckhe-animabook — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-animabook/)
+[![arckhe-animabook — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-animabook/guia/)
 
 # Animabook
 
