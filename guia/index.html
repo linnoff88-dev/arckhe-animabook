@@ -42,37 +42,178 @@
 <body>
 <div class="hero">
   <h1>animabook</h1>
-  <p>[animabook.vercel.app](https://animabook.vercel.app)</p>
+  <p><a href="https://animabook.vercel.app">animabook.vercel.app</a></p>
 </div>
 <div class="nav">
   <a href="https://linnoff88-dev.github.io/arckhe-animabook/guia/">Início</a>
   <a href="https://github.com/linnoff88-dev/arckhe-animabook">Repositório</a>
 </div>
 <div class="wrap">
-  <h2>Conteúdo publicado</h2>
-  <ul>
-    <li><a href="README.md">README.md</a></li>
-    <li><a href="doc/INETUSX_BASE_COMPLETA.md">doc/INETUSX_BASE_COMPLETA.md</a></li>
-    <li><a href="doc/StoryForge_AI_Project.md">doc/StoryForge_AI_Project.md</a></li>
-    <li><a href="doc/_sys_audio.md">doc/_sys_audio.md</a></li>
-    <li><a href="doc/_sys_episodio.md">doc/_sys_episodio.md</a></li>
-    <li><a href="doc/_sys_fase1.md">doc/_sys_fase1.md</a></li>
-    <li><a href="doc/_sys_imagem.md">doc/_sys_imagem.md</a></li>
-    <li><a href="doc/_sys_video.md">doc/_sys_video.md</a></li>
-    <li><a href="doc/contador_visitas.md">doc/contador_visitas.md</a></li>
-    <li><a href="doc/descricao_episodio.md">doc/descricao_episodio.md</a></li>
-    <li><a href="doc/ep01_primeiro_dia.json22222.txt">doc/ep01_primeiro_dia.json22222.txt</a></li>
-    <li><a href="doc/ep02---Capivara-Sumiu.md">doc/ep02---Capivara-Sumiu.md</a></li>
-    <li><a href="doc/ep07---A-LUA.md">doc/ep07---A-LUA.md</a></li>
-    <li><a href="doc/ep3--ratinho-fugiu.md">doc/ep3--ratinho-fugiu.md</a></li>
-    <li><a href="doc/ep6---Econtro-dos-Pets.md">doc/ep6---Econtro-dos-Pets.md</a></li>
-    <li><a href="doc/migration_v3.sql">doc/migration_v3.sql</a></li>
-    <li><a href="doc/personagens.md">doc/personagens.md</a></li>
-    <li><a href="doc/plano_admin_ingestao_livros.md">doc/plano_admin_ingestao_livros.md</a></li>
-    <li><a href="doc/preview.jpg">doc/preview.jpg</a></li>
-    <li><a href="doc/sistema_sprites.md">doc/sistema_sprites.md</a></li>
-  </ul>
-</div>
+<p><a href="https://linnoff88-dev.github.io/arckhe-animabook/guia/"><img src="https://linnoff88-dev.github.io/arckhe-animabook/capa/capa.png" alt="arckhe-animabook — ARCKHÉ AI"></a></p>
+<h1>Animabook</h1>
+<p><a href="https://animabook.vercel.app"><img src="https://linnoff88-dev.github.io/arckhe-animabook/guia/doc/preview.jpg" alt="Animabook — estante de livros"></a></p>
+<p><strong><a href="https://animabook.vercel.app">animabook.vercel.app</a></strong></p>
+<p>Plataforma web mobile-first para criar, publicar e interagir com histórias em quadrinhos animadas. Qualquer pessoa lê os livros; usuários logados escrevem seu próprio rascunho e publicam versões autorais que outros podem curtir e comentar.</p>
+<hr>
+<h2>Funcionalidades</h2>
+<ul>
+<li><strong>Reader animado</strong> — balões de fala com spring animation, narrador com efeito typewriter, transições entre cenas, swipe para navegar</li>
+<li><strong>Sidebar de publicações</strong> — painel lateral na página do livro lista todas as versões publicadas; ao selecionar, a história e o painel social carregam inline</li>
+<li><strong>Editor por usuário</strong> — cada usuário tem seu próprio rascunho por livro; salvo no Supabase com Ctrl+S</li>
+<li><strong>Balões arrastáveis</strong> — posicione cada balão livremente sobre a imagem</li>
+<li><strong>Publicações</strong> — botão "Publicar 🚀" cria versão pública; múltiplas publicações por livro, uma por autor</li>
+<li><strong>Likes e comentários</strong> — interações sociais nas publicações (requer login)</li>
+<li><strong>Auth completo</strong> — login/registro com email + senha via Supabase Auth</li>
+<li><strong>Contador de acessos</strong> — home exibe total de pageviews, visitantes logados e anônimos (via tabela <code>visits</code>)</li>
+<li><strong>Aspect ratio dinâmico</strong> — suporte a imagens landscape, portrait e square sem distorção</li>
+<li><strong>Mobile-first</strong> — layout responsivo, swipe para navegar entre cenas</li>
+</ul>
+<hr>
+<h2>Stack</h2>
+<table>
+<tr><th>Tecnologia</th><th>Uso</th></tr>
+<tr><th>Next.js 16 (App Router)</th><th>Framework, SSR, API routes, Proxy (middleware)</th></tr>
+<tr><th>React 19 + TypeScript</th><th>UI</th></tr>
+<tr><th>Framer Motion 12</th><th>Animações, drag & drop</th></tr>
+<tr><th>Tailwind CSS 4</th><th>Estilização (sem config file)</th></tr>
+<tr><th>Supabase</th><th>Auth, banco de dados (drafts, publications, likes, comments)</th></tr>
+<tr><th><code>@supabase/ssr</code></th><th>Sessão em cookies para SSR</th></tr>
+<tr><th>Google Fonts</th><th>Fredoka, Bangers, Nunito</th></tr>
+</table>
+<hr>
+<h2>Estrutura</h2>
+<pre>
+animabook/
+├── books/                         # Imagens PNG + story.md por livro
+│   ├── livro1/
+│   │   ├── Cena_01_...png
+│   │   └── story.md
+│   └── livro2/...
+│
+├── scripts/
+│   └── copyBooks.mjs              # Copia books/ → public/books/ antes do build
+│
+└── src/
+    ├── proxy.ts                   # Protege /editor/* (redireciona para /login)
+    ├── app/
+    │   ├── page.tsx               # Home: estante de livros
+    │   ├── sobre/                 # Página &quot;Como funciona&quot;
+    │   ├── login/                 # Login / registro
+    │   ├── book/[bookId]/         # Reader + lista de publicações
+    │   ├── editor/[bookId]/       # Editor (requer login)
+    │   ├── publication/[id]/      # Visualiza publicação + likes + comentários
+    │   ├── api/story/[bookId]/
+    │   │   ├── route.ts           # GET/POST rascunho
+    │   │   └── publish/route.ts   # POST cria publicação
+    │   └── api/visit/
+    │       └── route.ts           # POST registra visita (session_id + user_id opcional)
+    ├── components/
+    │   ├── reader/                # BookReader, SceneView, SpeechBubble, NarratorBox
+    │   ├── editor/                # StoryEditor, SceneEditorPanel, EditorToolbar
+    │   ├── auth/                  # AuthForm
+    │   └── ui/                   # BookShelf, ProgressDots, LikeButton, CommentSection, PublicationList
+    ├── lib/
+    │   ├── types.ts               # Scene, StoryData, Publication, Comment, UserProfile
+    │   ├── parseStory.ts
+    │   ├── getBooks.ts
+    │   ├── supabase-browser.ts    # Cliente browser (anon key)
+    │   ├── supabase-server.ts     # Cliente server (cookies)
+    │   └── supabase.ts            # Cliente admin (service role — server only)
+    └── hooks/
+        ├── useTypewriter.ts
+        ├── useSwipe.ts
+        └── useSceneState.ts
+</pre>
+<hr>
+<h2>Banco de dados (Supabase)</h2>
+<pre>
+profiles      -- id, username
+drafts        -- user_id, book_id, content   (unique user+book)
+publications  -- user_id, book_id, content, published_at
+likes         -- user_id, publication_id     (PK composta)
+comments      -- user_id, publication_id, text, created_at
+visits        -- session_id, user_id (nullable), created_at
+</pre>
+<p>Todas as tabelas têm RLS habilitada. Leitura de publicações/likes/comentários é pública; escrita requer autenticação. A tabela <code>visits</code> permite insert público (anon); leitura via service role apenas.</p>
+<pre>
+-- criar tabela visits
+create table visits (
+  id uuid default gen_random_uuid() primary key,
+  user_id uuid references auth.users,
+  session_id text not null,
+  created_at timestamptz default now()
+);
+alter table visits enable row level security;
+create policy &quot;visits insert public&quot; on visits for insert with check (true);
+</pre>
+<hr>
+<h2>Variáveis de ambiente</h2>
+<pre>
+NEXT_PUBLIC_SUPABASE_URL=https://...supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ...          # chave pública (anon)
+SUPABASE_SERVICE_ROLE_KEY=eyJ...              # chave secreta (server only)
+</pre>
+<hr>
+<h2>Formato do story.md</h2>
+<pre>
+# Título do Livro
+
+&lt;!-- scene: Cena_01_arquivo.png --&gt;
+
+&gt; Texto do narrador aparece acima da imagem com efeito typewriter.
+
+[Personagem@esq x=0.12 y=0.25]: Fala do personagem da esquerda.
+[Personagem@dir x=0.65 y=0.40]: Fala do personagem da direita.
+
+&lt;!-- scene: Cena_02_arquivo.png --&gt;
+
+&gt; Próxima cena...
+</pre>
+<p><strong>Regras:</strong></p>
+<ul>
+<li><code>&lt;!-- scene: arquivo.png --&gt;</code> → nova cena</li>
+<li><code>&gt; texto</code> → narrador</li>
+<li><code>[Nome@esq]</code> ou <code>[Nome@dir]</code> → balão esquerdo ou direito</li>
+<li><code>x=0.5 y=0.3</code> → posição do balão (fração 0–1 do container); opcional</li>
+</ul>
+<hr>
+<h2>Rodando localmente</h2>
+<pre>
+npm install
+npm run dev
+# abre em http://localhost:3000
+</pre>
+<table>
+<tr><th>URL</th><th>O que faz</th></tr>
+<tr><th><code>/</code></th><th>Estante de livros</th></tr>
+<tr><th><code>/sobre</code></th><th>Como funciona</th></tr>
+<tr><th><code>/login</code></th><th>Login / registro</th></tr>
+<tr><th><code>/book/livro1</code></th><th>Lê o livro 1</th></tr>
+<tr><th><code>/editor/livro1</code></th><th>Editor (requer login)</th></tr>
+<tr><th><code>/publication/[id]</code></th><th>Visualiza publicação com likes/comentários</th></tr>
+</table>
+<hr>
+<h2>Fluxo de autoria</h2>
+<pre>
+1. npm run dev
+2. Acesse /login → crie sua conta
+3. Acesse /editor/livro1
+4. Escreva narrador e diálogos por cena
+5. Arraste os balões para a posição desejada
+6. Ctrl+S para salvar rascunho no Supabase
+7. Clique em &quot;🚀 Publicar&quot; → redirecionado para /publication/[id]
+8. Outros usuários podem curtir e comentar
+</pre>
+<hr>
+<h2>Deploy</h2>
+<pre>
+# Inclua o livro inteiro; use -f porque imagens em books/ ficam ignoradas no git
+git add -f books/livro1/
+git commit -m &quot;conteúdo livro1&quot;
+git push   # Vercel faz build + deploy automaticamente (~90s)
+</pre>
+<p><strong>Vercel:</strong> configurar as três variáveis de ambiente em Settings → Environment Variables.</p>
+<p><strong>Importante:</strong> nunca commite <code>public/books/</code>; ele é gerado no build a partir de <code>books/</code>.</p>
 <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-animabook">arckhe-animabook</a></div>
 <script> (function () {
   try {
